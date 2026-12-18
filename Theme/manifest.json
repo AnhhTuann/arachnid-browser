@@ -1,0 +1,133 @@
+{
+  "manifest_version": 3,
+  "name": "Arachnid — Solstice Gold",
+  "version": "0.3.0",
+  "description": "Abyss and Obsidian surfaces, Champagne Gold tabs and controls. Matched to Arachnid Desktop and VS Code.",
+  "icons": {
+    "512": "icon.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [
+        21,
+        24,
+        32
+      ],
+      "frame_inactive": [
+        21,
+        24,
+        32
+      ],
+      "background_tab": [
+        21,
+        24,
+        32
+      ],
+      "background_tab_inactive": [
+        21,
+        24,
+        32
+      ],
+      "tab_background_text": [
+        202,
+        211,
+        225
+      ],
+      "tab_background_text_inactive": [
+        188,
+        198,
+        213
+      ],
+      "tab_text": [
+        232,
+        206,
+        135
+      ],
+      "toolbar": [
+        37,
+        43,
+        54
+      ],
+      "toolbar_text": [
+        237,
+        242,
+        247
+      ],
+      "toolbar_button_icon": [
+        232,
+        206,
+        135
+      ],
+      "bookmark_text": [
+        237,
+        242,
+        247
+      ],
+      "omnibox_background": [
+        24,
+        29,
+        40
+      ],
+      "omnibox_text": [
+        237,
+        242,
+        247
+      ],
+      "button_background": [
+        53,
+        62,
+        77
+      ],
+      "frame_incognito": [
+        37,
+        43,
+        54
+      ],
+      "frame_incognito_inactive": [
+        21,
+        24,
+        32
+      ],
+      "background_tab_incognito": [
+        37,
+        43,
+        54
+      ],
+      "background_tab_incognito_inactive": [
+        21,
+        24,
+        32
+      ],
+      "tab_background_text_incognito": [
+        233,
+        161,
+        197
+      ],
+      "tab_background_text_incognito_inactive": [
+        152,
+        163,
+        180
+      ],
+      "ntp_background": [
+        21,
+        24,
+        32
+      ],
+      "ntp_text": [
+        237,
+        242,
+        247
+      ],
+      "ntp_link": [
+        131,
+        206,
+        219
+      ],
+      "ntp_header": [
+        232,
+        206,
+        135
+      ]
+    }
+  }
+}

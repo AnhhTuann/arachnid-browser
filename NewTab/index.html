@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tab mới</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<div id="wall"></div>
+<header><img src="icon.png" width="36" height="36" alt="">ARACHNID
+<a id="weather" hidden href="https://open-meteo.com/" title="Dữ liệu từ Open-Meteo"></a>
+<button id="settings" aria-label="Tùy chỉnh" title="Tùy chỉnh"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 7h4m6 0h8M3 17h9m6 0h3"/><circle cx="10" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg></button></header>
+<div id="stage"><main>
+<time id="clock"></time>
+<div id="date"></div>
+<form id="search" role="search"><select id="engine" aria-label="Công cụ tìm kiếm"><option>Brave</option><option>Google</option><option>DuckDuckGo</option></select><input type="search" required id="query" aria-label="Tìm kiếm hoặc nhập địa chỉ" placeholder="Tìm kiếm hoặc nhập địa chỉ…" autocomplete="off"><button aria-label="Mở">→</button></form>
+<nav aria-label="Lối tắt"></nav>
+</main>
+<aside>
+<section id="calendar" hidden><div><button id="prev" aria-label="Tháng trước">‹</button><button id="month" title="Hôm nay"></button><button id="next" aria-label="Tháng sau">›</button></div><div id="days"></div></section>
+<section id="notes" hidden><label for="note">Ghi chú nhanh</label><textarea id="note" maxlength="16000" placeholder="Viết ở đây…" rows="4"></textarea></section>
+</aside></div>
+<dialog><form id="edit"><h2>Tab mới</h2>
+<label>Độ tối<input id="dim" type="range" min="0" max="80"></label>
+<label>Độ mờ<input id="blur" type="range" min="0" max="24"></label>
+<label>Hình nền<input id="file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<button type="button" id="reset">Dùng lại nền Solstice</button>
+<label>Hiện lịch<input type="checkbox" id="cal"></label>
+<label>Hiện ghi chú<input type="checkbox" id="memo"></label>
+<label>Thời tiết<input type="checkbox" id="forecast"></label>
+<input id="city" aria-label="Thành phố" placeholder="Tên thành phố" maxlength="90">
+<p id="privacy">Khi bật, tên thành phố và tọa độ tương ứng sẽ được gửi đến Open-Meteo. Không dùng GPS.</p>
+<h3>Lối tắt</h3><p>Kéo thả trên tab mới để sắp xếp. Nhấn × để bỏ một mục.</p>
+<div id="rows"></div><button type="button" id="more">＋ Thêm lối tắt</button>
+<p id="err" role="alert"></p>
+<footer><button type="button" id="cancel">Hủy</button><button class="save">Lưu</button></footer></form></dialog>
+</body></html>

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Arachnid New Tab — Solstice",
+  "version": "0.3.0",
+  "description": "Solstice • Tìm kiếm, lối tắt, lịch, ghi chú và thời tiết tùy chọn.",
+  "icons": {
+    "512": "icon.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "favicon"
+  ],
+  "optional_host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*"
+  ]
+}
